@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plato (Toxa) — Dasturiy Muhandislik va Tech Rahbarlar Mentorship Platformasi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="plato-header">
+    <div class="container nav-row">
+      <a href="#" class="brand">
+        <div class="logo-box">P</div>
+        <span class="brand-name">plato<span class="toxa-tag">Toxa</span></span>
+      </a>
+
+      <nav class="nav-menu">
+        <a href="#mentors">Mentorlar</a>
+        <a href="#matching">Mentor Topish</a>
+        <a href="#tracks">O'sish Yo'nalishlari</a>
+        <a href="#enterprise">Kompaniyalar Uchun</a>
+      </nav>
+
+      <div class="header-btns">
+        <button class="btn btn-ghost" id="btnLogin">Kirish</button>
+        <button class="btn btn-indigo" id="btnMatchMentor">Mentor Bilan Uchrashuv</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="plato-hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <div class="badge-tech"><i class="fa-solid fa-code-branch"></i> Top Tech Liderlar Hamjamiyati</div>
+        <h1>Muhandislik lideri sifatida <span class="text-indigo">tezroq va xatosiz</span> o'sing</h1>
+        <p>
+          Google, Netflix, Stripe va Meta kompaniyalarining VP of Engineering va Tech Lead mutaxassislaridan 1-ga-1 shaxsiy mentorlik oling.
+        </p>
+        <div class="hero-actions">
+          <a href="#matching" class="btn btn-indigo btn-lg">Mos Mentorni Topish (60 soniya)</a>
+          <a href="#mentors" class="btn btn-outline-dark btn-lg">Mentorlar Katalogi</a>
+        </div>
+        <div class="hero-proof">
+          <p><strong>1,500+</strong> CTO va Tech Leadlar har hafta Plato orqali o'smoqda</p>
+        </div>
+      </div>
+
+      <div class="hero-preview-card">
+        <div class="mentor-live-card">
+          <div class="m-avatar-wrap">
+            <div class="m-avatar">JD</div>
+            <span class="online-indicator"></span>
+          </div>
+          <div class="m-info">
+            <h3>Jasur Davronov</h3>
+            <p class="role">Head of AI Architecture • Ex-Meta</p>
+            <div class="tags">
+              <span>Team Scaling</span>
+              <span>System Design</span>
+              <span>LLM Infra</span>
+            </div>
+          </div>
+          <div class="m-action">
+            <span class="rating"><i class="fa-solid fa-star"></i> 4.98 (124 sessiya)</span>
+            <button class="btn btn-sm btn-indigo" onclick="bookMentor('Jasur Davronov')">Band Qilish</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mentors Directory -->
+  <section class="section" id="mentors">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="pre-title">Dunyo Bo'ylab Tan olingan Mutaxassislar</span>
+        <h2>Top Texnologiya Liderlari</h2>
+      </div>
+
+      <div class="mentors-grid">
+        <!-- Mentor 1 -->
+        <div class="mentor-item">
+          <div class="m-head">
+            <div class="avatar-letter bg-1">SK</div>
+            <div>
+              <h3>Sarah Jenkins</h3>
+              <p>VP of Engineering • Stripe</p>
+            </div>
+          </div>
+          <p class="bio">100+ kishilik distributed backend jamoalarini boshqarish va to'lov xavfsizligi arxitekturasi bo'yicha maslahatchi.</p>
+          <div class="m-topics">
+            <span>Engineering Org Design</span>
+            <span>Scaling to $10B</span>
+          </div>
+          <button class="btn btn-block btn-outline-dark" onclick="bookMentor('Sarah Jenkins')">30 daqiqa sessiya band qilish</button>
+        </div>
+
+        <!-- Mentor 2 -->
+        <div class="mentor-item">
+          <div class="m-head">
+            <div class="avatar-letter bg-2">AR</div>
+            <div>
+              <h3>Aziz Rahimov</h3>
+              <p>Director of Product • Booking.com</p>
+            </div>
+          </div>
+          <p class="bio">Product-Engineering hamkorligi, OKR tizimlari va yuqori yuklamali tizimlar optimizatsiyasi bo'yicha ekspert.</p>
+          <div class="m-topics">
+            <span>Product Strategy</span>
+            <span>Career Transition to VP</span>
+          </div>
+          <button class="btn btn-block btn-outline-dark" onclick="bookMentor('Aziz Rahimov')">30 daqiqa sessiya band qilish</button>
+        </div>
+
+        <!-- Mentor 3 -->
+        <div class="mentor-item">
+          <div class="m-head">
+            <div class="avatar-letter bg-3">EL</div>
+            <div>
+              <h3>Elena Lindqvist</h3>
+              <p>Principal Architect • Spotify</p>
+            </div>
+          </div>
+          <p class="bio">Mikroservislar arxitekturasi, musiqiy tahlil tizimlari va injenerlar motivatsiyasi bo'yicha murabbiy.</p>
+          <div class="m-topics">
+            <span>Microservices</span>
+            <span>1-on-1 Frameworks</span>
+          </div>
+          <button class="btn btn-block btn-outline-dark" onclick="bookMentor('Elena Lindqvist')">30 daqiqa sessiya band qilish</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Matching Wizard -->
+  <section class="section bg-light" id="matching">
+    <div class="container">
+      <div class="wizard-box">
+        <div class="wizard-header text-center">
+          <h2>Aqlli Mentor Tanlash Vositası</h2>
+          <p>O'z rolingiz va asosiy maqsadingizni belgilang — biz sizga eng mos mentorni tavsiya qilamiz.</p>
+        </div>
+
+        <div class="wizard-body">
+          <div class="wiz-step">
+            <label>1. Sizning hozirgi lavozimingiz:</label>
+            <div class="chip-group" id="roleChips">
+              <button class="chip active" data-role="Senior Engineer">Senior Dev</button>
+              <button class="chip" data-role="Tech Lead">Tech Lead</button>
+              <button class="chip" data-role="Engineering Manager">Eng Manager</button>
+              <button class="chip" data-role="VP / CTO">VP / CTO</button>
+            </div>
+          </div>
+
+          <div class="wiz-step">
+            <label>2. Siz duch kelayotgan asosiy muammo:</label>
+            <div class="chip-group" id="challengeChips">
+              <button class="chip active" data-challenge="Jamoani 2x kattalashtirish">Jamoani 2x kattalashtirish</button>
+              <button class="chip" data-challenge="Murakkab arxitektura tanlovi">Arxitektura & Masshtablash</button>
+              <button class="chip" data-challenge="Injenerlar bilan nizolar">Injenerlar bilan 1-on-1 va nizolar</button>
+              <button class="chip" data-challenge="Biznes va Mahsulot bilan muloqot">Biznes bilan umumiy til topish</button>
+            </div>
+          </div>
+
+          <div class="matched-recommendation" id="matchResult">
+            <div class="rec-card">
+              <div class="rec-avatar">⭐️</div>
+              <div class="rec-details">
+                <h4 id="recName">Sarah Jenkins (VP of Eng at Stripe)</h4>
+                <p id="recDesc">Siz tanlagan "Tech Lead" roli va "Jamoani 2x kattalashtirish" vazifasi bo'yicha 98% muvofiqlik darajasi.</p>
+              </div>
+              <button class="btn btn-indigo" id="btnBookMatched">Uchrashuv Belgilash</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="plato-footer">
+    <div class="container footer-row">
+      <div class="f-brand">
+        <h3>plato <span class="toxa-tag">Toxa</span></h3>
+        <p>Muhandislik va texnologiya yetakchilarini tarbiyalovchi global platforma.</p>
+        <small>© 2026 Toxa (qodirovtoirbektts-jpg). Barcha huquqlar himoyalangan.</small>
+      </div>
+      <div class="f-nav">
+        <h4>Resurslar</h4>
+        <a href="#mentors">Mentorlar Bazasi</a>
+        <a href="#matching">Match Qidiruvi</a>
+        <a href="#">Engineering Blog</a>
+      </div>
+      <div class="f-nav">
+        <h4>Kompaniya</h4>
+        <a href="#">Biz haqimizda</a>
+        <a href="#">Karyera</a>
+        <a href="#">Maxfiylik siyosati</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast-plato" id="platoToast">Xabar</div>
+
+  <script src="app.js"></script>
+</body>
+</html>
